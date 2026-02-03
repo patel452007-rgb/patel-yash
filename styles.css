@@ -1,0 +1,17 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+#hero {
+    background-image: url('https://via.placeholder.com/1920x600?text=Stock+Market+Background'); /* Replace with a real image URL */
+    background-size: cover;
+    background-position: center;
+}
+
+section {
+    padding: 60px 0;
+}
+
+footer a {
+    text-decoration: none;
+}
